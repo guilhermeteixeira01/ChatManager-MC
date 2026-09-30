@@ -1,7 +1,0 @@
-name: ChatManager
-version: '1.0'
-main: br.com.teixeira.chatManager.ChatManager
-api-version: '1.20'
-softdepend: [LuckPerms]
-description: Plugin de gerenciamento de chat com prefixos e cores via LuckPerms
-author: Guilherme Teixeira
