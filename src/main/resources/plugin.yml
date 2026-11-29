@@ -1,5 +1,5 @@
 name: ChatManager
-version: '1.0'
+version: '${project.version}'
 main: br.com.teixeira.chatManager.ChatManager
 api-version: '1.20'
 softdepend: [LuckPerms]
